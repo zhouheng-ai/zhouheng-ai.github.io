@@ -419,7 +419,7 @@ title: Heng Zhou
 
 <p>
 I am with the Josef Kittler Research Institute on Artifcial Intelligence, Jiangnan University, China, as well as International Joint Laboratory on Artificial Intelligence, Ministry of Education, China.
-I received the Ph.D. degree from Xidian University in 2024. 
+I received the Ph.D. degree from Xidian University in 2021. 
 My research interests include remote sensing and multimodal learning.
 
 </p>
