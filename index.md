@@ -435,10 +435,10 @@ My research interests include remote sensing and multimodal learning.
   rel="noopener noreferrer"
     >📖 Google Scholar</a>
   &nbsp;·&nbsp;
-  <a href="https://www.researchgate.net/profile/Heng-Zhou-6"
+  <a href="https://ai.jiangnan.edu.cn/info/1010/2126.htm"
     target="_blank"
   rel="noopener noreferrer"
-    >🏫 ResearchGate</a>
+    >🏫 InstitutionPage</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/VisionVerse"
     target="_blank"
