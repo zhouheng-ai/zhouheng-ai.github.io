@@ -438,7 +438,7 @@ My research interests include remote sensing and multimodal learning.
   <a href="https://ai.jiangnan.edu.cn/info/1010/2126.htm"
     target="_blank"
   rel="noopener noreferrer"
-    >🏫 InstitutionPage</a>
+    >🏫 Institution Page</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/VisionVerse"
     target="_blank"
