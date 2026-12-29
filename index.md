@@ -456,8 +456,6 @@ My research interests include remote sensing and multimodal learning.
 
 {% include publications.html %}
 
-{% include funding.html %}
-
 {% include awards.html %}
 
 {% include openings.html %}
